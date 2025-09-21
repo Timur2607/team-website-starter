@@ -1,0 +1,50 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Визитка группы — Галерея</title>
+  <link rel="stylesheet" href="./css/main.css" />
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <a class="logo" href="index.html">Группа XYZ</a>
+      <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="gallery.html" aria-current="page">Галерея</a></li>
+        <li><a href="contact.html">Связаться</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Галерея</h1>
+    <p>Добавьте ваши изображения в <code>assets/images/</code>. Имена укажите ниже.</p>
+
+    <div class="gallery" id="gallery" aria-live="polite">
+      <!-- Примеры элементов. Замените пути на свои картинки -->
+      <button class="thumb" data-full="../assets/images/sample1.jpg" aria-label="Открыть изображение 1">
+        <img src="../assets/images/sample1.jpg" alt="Пример фото 1" />
+      </button>
+      <button class="thumb" data-full="../assets/images/sample2.jpg" aria-label="Открыть изображение 2">
+        <img src="../assets/images/sample2.jpg" alt="Пример фото 2" />
+      </button>
+    </div>
+
+    <dialog id="lightbox" aria-label="Просмотр изображения">
+      <img id="lightbox-img" alt="" />
+      <form method="dialog">
+        <button class="btn">Закрыть</button>
+      </form>
+    </dialog>
+  </main>
+
+  <footer class="container">
+    <small>© 2025 Группа XYZ</small>
+  </footer>
+
+  <script src="./js/gallery.js"></script>
+</body>
+</html>
